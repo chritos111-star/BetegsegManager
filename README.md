@@ -1,35 +1,35 @@
-🏥 Betegség Manager
-📌 Projekt leírása
+Betegség Manager
+Projekt leírása
 
 A Betegség Manager egy C# Windows Forms alapú asztali alkalmazás, amely betegségek adatainak kezelésére, keresésére és rendszerezésére szolgál.
 
-A projekt célja egy egyszerűen használható nyilvántartó rendszer létrehozása volt, amely bemutatja az adatkezelési, felhasználói felület-tervezési és objektumorientált programozási ismeretek alkalmazását.
+A projekt célja egy egyszerűen használható nyilvántartó rendszer létrehozása volt, amely bemutatja az adatkezelés, a felhasználói felület kialakítás és az objektumorientált programozás gyakorlati alkalmazását.
 
-🚀 Funkciók
+Funkciók
 Betegségek adatainak kezelése
 Új adatok hozzáadása
 Adatok módosítása és törlése
 Keresési lehetőség
 Adatok megjelenítése táblázatos formában
-Egyszerű és átlátható felhasználói felület
-🛠️ Használt technológiák
+Átlátható Windows Forms felhasználói felület
+Használt technológiák
 C#
 Windows Forms
 .NET Framework
 Object-Oriented Programming (OOP)
 Event-driven programming
 Git / GitHub
-🧱 Projekt felépítése
+Projekt felépítése
 
 A program objektumorientált szemlélet alapján készült.
 
 Főbb elemek:
 
 Adatmodellek az adatok kezelésére
-Felhasználói felület Windows Forms segítségével
+Windows Forms alapú felhasználói felület
 Eseménykezelés a vezérlők működéséhez
 Keresési és adatkezelési logika
-🎯 A projekt célja
+A projekt célja
 
 A projekt elkészítése során gyakoroltam:
 
@@ -38,7 +38,7 @@ Objektumorientált tervezést
 Windows Forms alkalmazások fejlesztését
 Felhasználói felület kialakítását
 Adatok kezelését és rendszerezését
-👨‍💻 Készítette
+Készítette
 
 Rigó Adrián
 
