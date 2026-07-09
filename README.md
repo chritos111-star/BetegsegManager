@@ -1,44 +1,50 @@
-Betegség Manager
-Projekt leírása
+# Betegség Manager
 
-A Betegség Manager egy C# Windows Forms alapú asztali alkalmazás, amely betegségek adatainak kezelésére, keresésére és rendszerezésére szolgál.
+C# Windows Forms alapú asztali alkalmazás betegségek adatainak kezelésére, keresésére és rendszerezésére.
 
-A projekt célja egy egyszerűen használható nyilvántartó rendszer létrehozása volt, amely bemutatja az adatkezelés, a felhasználói felület kialakítás és az objektumorientált programozás gyakorlati alkalmazását.
+## Funkciók
 
-Funkciók
-Betegségek adatainak kezelése
-Új adatok hozzáadása
-Adatok módosítása és törlése
-Keresési lehetőség
-Adatok megjelenítése táblázatos formában
-Átlátható Windows Forms felhasználói felület
-Használt technológiák
-C#
-Windows Forms
-.NET Framework
-Object-Oriented Programming (OOP)
-Event-driven programming
-Git / GitHub
-Projekt felépítése
+- Betegségek adatainak kezelése
+- Új adatok hozzáadása
+- Adatok módosítása és törlése
+- Keresési lehetőség
+- Adatok megjelenítése táblázatos formában
+- Átlátható Windows Forms felhasználói felület
+
+## Technológiák
+
+- C#
+- Windows Forms
+- .NET Framework
+- Object-Oriented Programming (OOP)
+- Event-driven programming
+- Git & GitHub
+
+## Projekt célja
+
+A projekt célja egy egyszerűen használható betegség nyilvántartó rendszer elkészítése volt.
+
+A fejlesztés során gyakoroltam a C# programozási alapokat, az objektumorientált tervezést, a Windows Forms alkalmazások fejlesztését, valamint az adatok kezelését és rendszerezését.
+
+## Projekt felépítése
 
 A program objektumorientált szemlélet alapján készült.
 
 Főbb elemek:
 
-Adatmodellek az adatok kezelésére
-Windows Forms alapú felhasználói felület
-Eseménykezelés a vezérlők működéséhez
-Keresési és adatkezelési logika
-A projekt célja
+- Adatmodellek az adatok kezelésére
+- Windows Forms alapú felhasználói felület
+- Eseménykezelés a vezérlők működéséhez
+- Keresési és adatkezelési logika
 
-A projekt elkészítése során gyakoroltam:
+## Főbb programozási megoldások
 
-C# programozási alapokat
-Objektumorientált tervezést
-Windows Forms alkalmazások fejlesztését
-Felhasználói felület kialakítását
-Adatok kezelését és rendszerezését
-Készítette
+- Objektumorientált osztálystruktúra kialakítása
+- Adatok kezelése és megjelenítése
+- Keresési funkció megvalósítása
+- Felhasználói események kezelése Windows Forms környezetben
+
+## Fejlesztő
 
 Rigó Adrián
 
